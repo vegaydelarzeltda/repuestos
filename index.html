@@ -900,6 +900,17 @@ function siteRuntime(){
     return out;
   }
   function compatRows(p){ return normalizeCompat(p); }
+  function compatLine(p){
+    var rows = compatRows(p);
+    var parts = [];
+    rows.slice(0, 3).forEach(function(r){
+      var bits = [];
+      COMPAT_FIELDS.forEach(function(k){ if(r[k]) bits.push(r[k]); });
+      if(bits.length) parts.push(bits.join(' '));
+    });
+    var out = parts.join(' · ');
+    return out.length > 180 ? out.slice(0, 177) + '…' : out;
+  }
   function store(){ return S.store || {}; }
   function shipping(){ return S.shipping || {}; }
   function locationInfo(){ return S.location || {}; }
