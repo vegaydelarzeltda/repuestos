@@ -1,6 +1,6 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-22T15:23:33.531Z",
+  "updatedAt": "2026-12-22T15:43:30.271Z",
   "store": {
     "name": "Repuestos Tren Delantero",
     "currency": "CLP",
@@ -36,6 +36,12 @@
       "name": "Amortiguadores",
       "blurb": "Amortiguadores delanteros",
       "img": ""
+    },
+    {
+      "id": "cat-mxyvbwml-pgj0",
+      "name": "Limpieza",
+      "blurb": "Shampoo, Aromatizantes y más.",
+      "img": "https://lh3.googleusercontent.com/pw/AP1GczMFxJFh7mgoprGYvXryd7CDJ3Ph5M-UZW_rafqYzKyLXniJUe4Rp7N7FK50Kad3JvpiPdIVJtFE-eOoDorVWomkS7PgeC4s9kynlaaNgHyeju2X2A9metOT9AdQ5TTXD3OE1hHHyVTeoSeljprFoSs=w1334-h1000-s-no?authuser=0"
     }
   ],
   "products": [
