@@ -1,6 +1,6 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-22T15:43:30.271Z",
+  "updatedAt": "2026-12-22T15:46:36.670Z",
   "store": {
     "name": "Repuestos Tren Delantero",
     "currency": "CLP",
@@ -92,6 +92,21 @@
       "stock": 123,
       "img": "",
       "note": ""
+    },
+    {
+      "id": "p-mxyviuqe-fy0h",
+      "name": "Palmera Aromatizante New Car",
+      "brand": "California Scents",
+      "oem": "ARM",
+      "catId": "",
+      "compat": [],
+      "price": 1000,
+      "stock": 2,
+      "img": "",
+      "note": "",
+      "offer": false,
+      "offerPriceBefore": 0,
+      "offerNote": ""
     }
   ]
 }
