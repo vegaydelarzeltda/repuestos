@@ -1,0 +1,67 @@
+{
+  "schema": "tren-delantero.catalog.v1",
+  "updatedAt": "2026-12-22T13:33:21.839Z",
+  "store": {
+    "name": "Repuestos Tren Delantero",
+    "currency": "CLP",
+    "catalogPath": "catalogo.json"
+  },
+  "categories": [
+    {
+      "id": "cat-bandejas",
+      "name": "Bandejas",
+      "blurb": "Bandejas y parrillas de suspensión",
+      "img": ""
+    },
+    {
+      "id": "cat-terminales",
+      "name": "Terminales",
+      "blurb": "Terminales de dirección",
+      "img": ""
+    },
+    {
+      "id": "cat-rotulas",
+      "name": "Rótulas",
+      "blurb": "Rótulas de suspensión",
+      "img": ""
+    },
+    {
+      "id": "cat-bieletas",
+      "name": "Bieletas",
+      "blurb": "Bieletas estabilizadoras",
+      "img": ""
+    },
+    {
+      "id": "cat-amortiguadores",
+      "name": "Amortiguadores",
+      "blurb": "Amortiguadores delanteros",
+      "img": ""
+    }
+  ],
+  "products": [
+    {
+      "id": "p-mxyphkpc-slu4",
+      "name": "aaaaaa",
+      "brand": "aaaaaa",
+      "oem": "111111111",
+      "catId": "cat-bandejas",
+      "compat": [
+        {
+          "make": "aaaaaa",
+          "models": "bbbbbbbbb",
+          "years": "2000-3000",
+          "cyl": "1234",
+          "version": "cc",
+          "motor": "d5f6",
+          "valves": "",
+          "fuel": "bencina",
+          "chassis": "rb"
+        }
+      ],
+      "price": 0,
+      "stock": 5,
+      "img": "",
+      "note": ""
+    }
+  ]
+}
