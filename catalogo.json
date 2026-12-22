@@ -1,6 +1,6 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-22T13:37:09.533Z",
+  "updatedAt": "2026-12-22T15:18:32.521Z",
   "store": {
     "name": "Repuestos Tren Delantero",
     "currency": "CLP",
@@ -61,6 +61,30 @@
       "price": 0,
       "stock": 5,
       "img": "https://lh3.googleusercontent.com/pw/AP1GczP-Wggkm0wkKfSAWyjcvWsYbCglBRXNicn8akWi4dyiab0gGoLa6zLBC2T-KLjz8D8yf1RP1fzqjMd020Q6lYqvEVv5zMOOXt6LNm2aWkJeizKhjiVPdVexUEdecAOgJA5Z63ZLUgl4N9nne-wUDyHV=w1334-h1000-s-no?authuser=0",
+      "note": ""
+    },
+    {
+      "id": "p-mxyulggq-egkk",
+      "name": "aaaaaaaaaaaaaaa",
+      "brand": "bbbbbbbbbbbb",
+      "oem": "ccccccccccccc",
+      "catId": "",
+      "compat": [
+        {
+          "make": "ddddddddddddd",
+          "models": "ffffffffff",
+          "years": "10-9999",
+          "cyl": "gggggggggg",
+          "version": "hhhhhhhhhhhhhhhh",
+          "motor": "yyyyyyy",
+          "valves": "jjjjjjjjjjjjj",
+          "fuel": "kkkkkkkkkkk",
+          "chassis": "llllllllll"
+        }
+      ],
+      "price": 0,
+      "stock": 123,
+      "img": "",
       "note": "",
       "offer": false,
       "offerPriceBefore": 0,
