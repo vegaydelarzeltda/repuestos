@@ -170,7 +170,7 @@
           </div>
           <p class="hint">El logo se muestra junto al nombre en la barra superior. Si lo dejas vacío, solo aparece el nombre.</p>
           <div class="field"><label for="fStoreName">Nombre del local</label><input id="fStoreName" type="text" data-bind="store.name" placeholder="Ej. Repuestos Tren Delantero"></div>
-          <div class="field"><label for="fStoreTag">Esologan o descripcin breve</label><textarea id="fStoreTag" rows="2" data-bind="store.tagline" placeholder="Repuestos y componentes de suspensión delantera."></textarea></div>
+          <div class="field"><label for="fStoreTag">Eslogan o descripción breve</label><textarea id="fStoreTag" rows="2" data-bind="store.tagline" placeholder="Repuestos y componentes de suspensión delantera."></textarea></div>
           <div class="field"><label for="fStoreHours">Frase de horario (barra superior)</label><input id="fStoreHours" type="text" data-bind="store.hoursLine" placeholder="Lun a Vie 9:00–19:00 · Sáb 9:00–14:00"></div>
           <div class="row2">
             <div class="field"><label for="fPhone">Teléfono</label><input id="fPhone" type="text" data-bind="store.phone" placeholder="+56 9 1234 5678"></div>
@@ -205,6 +205,7 @@
           </div>
           <div class="actions-left">
             <button type="button" class="btn" id="btnTestConnection">Probar conexión</button>
+            <button type="button" class="btn" id="btnLoadProgress">Cargar desde GitHub</button>
             <button type="button" class="btn btn-solid" id="btnSaveProgress">Guardar progreso en GitHub</button>
           </div>
           <p class="hint" id="connStatus">El Worker guarda el catálogo en la ruta configurada como CATALOG_PATH (por defecto catalogo.json). Requiere PIN. El PIN no se guarda ni se exporta.</p>
@@ -213,7 +214,7 @@
         <div class="block">
           <div class="block-head"><h3>Vista en móviles</h3></div>
           <div class="row2">
-            <label class="chk"><input type="checkbox" data-bind="mobile.showTagline" data-type="bool"> Mostrar esologan en la barra (móvil)</label>
+            <label class="chk"><input type="checkbox" data-bind="mobile.showTagline" data-type="bool"> Mostrar eslogan en la barra (móvil)</label>
           </div>
           <div class="row2">
             <div class="field"><label for="fMobView">Vista por defecto en móvil</label>
@@ -2457,6 +2458,31 @@ function testConnection(){
     setConnStatus('Fallo: ' + e.message, false);
   });
 }
+async function loadProgressFromGitHub(){
+  var path = String(state.store.catalogPath || 'catalogo.json').trim() || 'catalogo.json';
+  if(!confirm('Esto reemplazará las categorías y productos de este navegador por los de ' + path + ' en GitHub. ¿Continuar?')) return;
+  setConnStatus('Cargando catálogo desde GitHub…', true);
+  try{
+    var res = await fetch(path + (path.indexOf('?')>-1 ? '&' : '?') + 'v=' + Date.now(), {cache:'no-store'});
+    if(!res.ok) throw new Error('No se encontró ' + path + ' en este sitio.');
+    var data = await res.json();
+    if(!data || data.schema !== 'tren-delantero.catalog.v1' || !Array.isArray(data.categories) || !Array.isArray(data.products)){
+      throw new Error('El archivo no tiene el formato de catálogo esperado.');
+    }
+    state.categories = data.categories;
+    state.products = data.products;
+    if(data.store && data.store.name) state.store.name = data.store.name;
+    if(data.store && data.store.currency) state.store.currency = data.store.currency;
+    hydrateForm();
+    renderCatList();
+    renderProdList();
+    changed();
+    setConnStatus('Catálogo cargado: ' + data.products.length + ' repuestos.', true);
+    toast('Catálogo cargado desde GitHub');
+  }catch(e){
+    setConnStatus('No se pudo cargar: ' + (e && e.message ? e.message : 'error de red'), false);
+  }
+}
 async function saveProgressToGitHub(){
   var pin = ($('#progressPin').value || '').trim();
   var msg = ($('#progressMsg').value || '').trim();
@@ -2490,6 +2516,7 @@ async function saveProgressToGitHub(){
 }
 $('#progressConfirm').addEventListener('click', saveProgressToGitHub);
 $('#btnTestConnection').addEventListener('click', testConnection);
+$('#btnLoadProgress').addEventListener('click', loadProgressFromGitHub);
 
 $('#btnReset').addEventListener('click', function(){
   if(!confirm('Esto borra los cambios guardados en este navegador y vuelve al estado inicial. ¿Continuar?')) return;
