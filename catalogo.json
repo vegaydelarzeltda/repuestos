@@ -1,10 +1,98 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-22T15:46:38.286Z",
+  "updatedAt": "2026-12-23T15:17:20.774Z",
   "store": {
     "name": "Repuestos Tren Delantero",
+    "tagline": "Repuestos y componentes de suspensión delantera. Atención directa en local.",
+    "hoursLine": "Lun a Vie 9:00-19:00  Sb 9:00-14:00",
+    "phone": "+56 9 1234 5678",
+    "whatsapp": "+56 9 1234 5678",
     "currency": "CLP",
+    "logoUrl": "",
+    "logoHeight": 56,
+    "offersNote": "Precios rebajados por stock o cambio de línea. Unidades sujetas a disponibilidad.",
+    "paymentLinkUrl": "https://www.tuu.cl/vydrepuestospago",
+    "paymentLinkLabel": "Pagar con link",
+    "progressEndpoint": "https://tren-catalogo.inversionesvegaydelarzeltda.workers.dev/guardar-progreso",
     "catalogPath": "catalogo.json"
+  },
+  "theme": {
+    "preset": "mostrador",
+    "accent": "#1f6a54",
+    "bg": "#f7f7f4",
+    "surface": "#ffffff",
+    "ink": "#1f2421",
+    "border": "#e3e5e0",
+    "radius": 8
+  },
+  "mobile": {
+    "logoHeight": 44,
+    "showTagline": true,
+    "defaultView": "cards",
+    "categoryLayout": "rail",
+    "density": "comfortable"
+  },
+  "location": {
+    "address": "Av. Ejemplo 1234",
+    "city": "Santiago",
+    "mapsUrl": "",
+    "hours": [
+      {
+        "d": "Lunes a Viernes",
+        "h": "9:00 - 19:00"
+      },
+      {
+        "d": "Sábado",
+        "h": "9:00 - 14:00"
+      },
+      {
+        "d": "Domingo",
+        "h": "Cerrado"
+      }
+    ]
+  },
+  "shipping": {
+    "pickup": true,
+    "delivery": true,
+    "fee": 4990,
+    "quote": false,
+    "note": "Despacho a coordinar según comuna."
+  },
+  "faq": [
+    {
+      "id": "faq-1",
+      "q": "¿Cómo retiro mi pedido?",
+      "a": "El retiro es en el local, de lunes a sábado en horario de atención. Te avisamos por WhatsApp cuando el pedido está listo."
+    },
+    {
+      "id": "faq-2",
+      "q": "¿Hacen despachos?",
+      "a": "Sí, despachamos dentro de la ciudad y a regiones por agencia. El costo y el plazo se confirman por WhatsApp según comuna."
+    },
+    {
+      "id": "faq-3",
+      "q": "¿Qué garantía tienen los repuestos?",
+      "a": "Todos los repuestos tienen garantía por fallas de fabricación. Los cambios se coordinan presentando el comprobante de compra."
+    },
+    {
+      "id": "faq-4",
+      "q": "¿Cómo sé si la pieza sirve para mi vehículo?",
+      "a": "Puedes consultar por WhatsApp con el modelo, año y versión del vehículo. También revisamos el código OEM de la pieza original."
+    },
+    {
+      "id": "faq-5",
+      "q": "¿Qué hacer si ingreso un monto equivocado al momento de pagar?",
+      "a": "Antes de pagar debes confirmar el monto final exacto mostrado por el carrito. Si ingresas un monto distinto al pagar por el link, el error es responsabilidad del cliente. Si aplica devolución, el monto devuelto puede ser menor por retenciones o descuentos asociados a IVA/comisiones sobre lo pagado. La empresa se hace responsable únicamente cuando el error proviene de un mal cálculo en la suma final generada por el carrito de esta página web."
+    }
+  ],
+  "maintenance": {
+    "enabled": true,
+    "title": "Estamos en mantenimiento",
+    "message": "Estamos actualizando el catálogo. Escríbenos y te ayudamos por WhatsApp.",
+    "showWhatsapp": true,
+    "showPhone": true,
+    "showHours": true,
+    "showAddress": false
   },
   "categories": [
     {
