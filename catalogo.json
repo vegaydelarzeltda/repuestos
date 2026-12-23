@@ -1,14 +1,14 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-23T15:17:20.774Z",
+  "updatedAt": "2026-12-23T15:19:31.364Z",
   "store": {
     "name": "Repuestos Tren Delantero",
     "tagline": "Repuestos y componentes de suspensión delantera. Atención directa en local.",
-    "hoursLine": "Lun a Vie 9:00-19:00  Sb 9:00-14:00",
-    "phone": "+56 9 1234 5678",
-    "whatsapp": "+56 9 1234 5678",
+    "hoursLine": "Lun a Vie 9:00-19:00  Sb 9:00-18:00",
+    "phone": "+56 9 3594 3369",
+    "whatsapp": "+56 9 3594 3369",
     "currency": "CLP",
-    "logoUrl": "",
+    "logoUrl": "https://lh3.googleusercontent.com/pw/AP1GczMbG1EKB0PQmrsnlpAan_aKnodTJCkGflyMSdbqKJjROSKS0tvT--nbIEsGixFEv8fzkP-RB9Ho8L3gFTBhmFw3msE1-2oGF6Xkly_oiH_Zrzle-4X5RTVg-TJg_2t7T6HiyOZ_HWy6YmpcNVhz_Ew=w579-h579-s-no?authuser=0",
     "logoHeight": 56,
     "offersNote": "Precios rebajados por stock o cambio de línea. Unidades sujetas a disponibilidad.",
     "paymentLinkUrl": "https://www.tuu.cl/vydrepuestospago",
@@ -54,7 +54,7 @@
   "shipping": {
     "pickup": true,
     "delivery": true,
-    "fee": 4990,
+    "fee": 2000,
     "quote": false,
     "note": "Despacho a coordinar según comuna."
   },
