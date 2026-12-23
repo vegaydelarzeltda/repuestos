@@ -1,6 +1,6 @@
 {
   "schema": "tren-delantero.catalog.v1",
-  "updatedAt": "2026-12-23T15:22:20.101Z",
+  "updatedAt": "2026-12-23T15:42:12.918Z",
   "store": {
     "name": "V&D Repuestos",
     "tagline": "Repuestos, Neumáticos y Baterías.",
@@ -18,11 +18,11 @@
   },
   "theme": {
     "preset": "mostrador",
-    "accent": "#1f6a54",
+    "accent": "#6164FF",
     "bg": "#f7f7f4",
-    "surface": "#ffffff",
+    "surface": "#FFFFF1",
     "ink": "#1f2421",
-    "border": "#e3e5e0",
+    "border": "#FFFC61",
     "radius": 8
   },
   "mobile": {
@@ -92,7 +92,7 @@
     "showWhatsapp": true,
     "showPhone": true,
     "showHours": true,
-    "showAddress": false
+    "showAddress": true
   },
   "categories": [
     {
@@ -152,7 +152,7 @@
           "chassis": "rb"
         }
       ],
-      "price": 0,
+      "price": 3000,
       "stock": 5,
       "img": "https://lh3.googleusercontent.com/pw/AP1GczP-Wggkm0wkKfSAWyjcvWsYbCglBRXNicn8akWi4dyiab0gGoLa6zLBC2T-KLjz8D8yf1RP1fzqjMd020Q6lYqvEVv5zMOOXt6LNm2aWkJeizKhjiVPdVexUEdecAOgJA5Z63ZLUgl4N9nne-wUDyHV=w1334-h1000-s-no?authuser=0",
       "note": ""
